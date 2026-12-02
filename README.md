@@ -1,12 +1,19 @@
 
-# 🌍 Live Weather Intelligence & Environmental Analytics
+# 🌍 Live Weather Intelligence & Environmental Analytics Platform
+
+### 🚀 Live Demo
+**Try the application here:**
+
+[🌐 Open Live Weather Intelligence Dashboard](https://rkjivani-live-weather-intelligence-app-ym0bly.streamlit.app/)
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://rkjivani-live-weather-intelligence-app-ym0bly.streamlit.app/)
 
 An end-to-end data analytics platform using real-world
 weather and air-quality APIs.
 
-## Features
+## ✨ Features
 
-- Live API data collection
+- Live weather API integration
 - Global city search
 - Current weather analysis
 - Hourly weather forecasting
@@ -19,60 +26,16 @@ weather and air-quality APIs.
 - CSV data exports
 - Automated testing
 
-## Technology Stack
+## 🛠️ Technology Stack
 
-Python, REST APIs, Pandas, SQLite,
-Streamlit, Plotly, SQL, Pytest
+Python | REST APIs | Pandas | SQLite |
+Streamlit | Plotly | SQL | Pytest
 
-## Data Sources
+## 🌐 Live Application
 
-- Open-Meteo Weather API
-- Open-Meteo Air Quality API
-- Open-Meteo Geocoding API
+https://rkjivani-live-weather-intelligence-app-ym0bly.streamlit.app/
 
-## Installation
-
-Clone the repository:
-
-    git clone YOUR_REPOSITORY_URL
-
-Navigate into the project:
-
-    cd live-weather-intelligence-platform
-
-Create a virtual environment:
-
-    python -m venv venv
-
-Activate it:
-
-    venv\Scripts\activate
-
-Install dependencies:
-
-    pip install -r requirements.txt
-
-Run the application:
-
-    streamlit run app.py
-
-## Run Tests
-
-    pytest -v
-
-## Database
-
-SQLite stores weather and air-quality snapshots
-collected from the APIs.
-
-## Data Attribution
-
-Weather and air-quality data:
-https://open-meteo.com/
-
-Data license: CC BY 4.0
-
-## Developer
+## 👩‍💻 Developer
 
 Rushi Jivani
 
